@@ -1,0 +1,12 @@
+[04:17:33] [Server thread/INFO]: Loading properties
+[04:17:33] [Server thread/INFO]: Default game type: SURVIVAL
+[04:17:33] [Server thread/INFO]: Generating keypair
+[04:17:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[04:17:33] [Server thread/INFO]: Using epoll channel type
+[04:17:33] [Server thread/INFO]: Preparing level "world"
+[04:17:33] [Server thread/INFO]: Loaded 488 advancements
+[04:17:33] [Server thread/INFO]: Preparing start region for level 0
+[04:17:34] [Server thread/INFO]: Preparing spawn area: 69%
+[04:17:34] [Server thread/INFO]: Done (1.413s)! For help, type "help" or "?"
+[04:17:34] [Server thread/INFO]: Starting remote control listener
+[04:17:34] [RCON Listener #1/INFO]: RCON running on 0.0.0.0:25575

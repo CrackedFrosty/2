@@ -1,0 +1,34 @@
+version: "3"
+
+services:
+  mc:
+    image: itzg/minecraft-server
+    networks:
+      serverbridge:
+        ipv4_address: 10.1.0.2
+    expose:
+      - 25565
+    environment:
+      EULA: "TRUE"
+      VERSION: "1.12.2"
+    tty: true
+    stdin_open: true
+    restart: unless-stopped
+    volumes:
+      - "./data:/data"
+  playit:
+    image: embeddedt/playit
+    stop_grace_period: 1s
+    networks:
+      serverbridge:
+        ipv4_address: 10.1.0.3
+    volumes:
+      - "./playit:/etc/playit"
+
+networks:
+  serverbridge:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 10.1.0.0/24
