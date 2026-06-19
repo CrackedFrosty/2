@@ -1,0 +1,3 @@
+refresh_from_api = true
+secret_key = 'bb830239f65eac32e613721072be0a1b794e537a800d3bc0ee942ffc42a0b7bf'
+mappings = []
